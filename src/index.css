@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Target html and body directly */
+html, body, #root {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hardcode initial dark/light background states */
+html.dark, 
+html.dark body, 
+html.dark #root {
+  background-color: #0f172a !important;
+  color: #f8fafc;
+}
+
+html.light, 
+html.light body, 
+html.light #root {
+  background-color: #f1f5f9 !important;
+  color: #0f172a;
+}
+
+/* Smooth fade-in and slide-up for cards and UI elements */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Subtle scaling pop for checkboxes and action buttons */
+@keyframes popScale {
+  0% {
+    transform: scale(0.95);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop {
+  animation: popScale 0.2s ease-out;
+}
