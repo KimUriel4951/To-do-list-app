@@ -13,7 +13,7 @@ Frontend web project
 
 ## កម្មវិធីបកប្រែ React
 
-កម្មវិធីបកប្រែ React មិនត្រូវបានបើកប្រើនៅក្នុងទំរង់នេះ ដោយសារប៉ះពាល់របស់វาต่อការសម្របសម្រួលពេលអភិវឌ្ឍន៍ និងការសាងសង់។ ដើម្បីបន្ថែមវា សូមមើលឯកសារនេះ: [this documentation](https://react.dev/learn/react-compiler/installation).
+កម្មវិធីបកប្រែ React មិនត្រូវបានបើកប្រើនៅក្នុងទំរង់នេះ ដោយសារប៉ះពាល់របស់វาការសម្របសម្រួលពេលអភិវឌ្ឍន៍ និងការសាងសង់។ ដើម្បីបន្ថែមវា សូមមើលឯកសារនេះ: [this documentation](https://react.dev/learn/react-compiler/installation).
 
 ## ពង្រីកការកំណត់ Oxlint
 
